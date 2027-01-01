@@ -1,0 +1,11 @@
+services:
+  ai-customer-support-agent:
+    build: .
+    image: ai-customer-support-agent:latest
+    ports:
+      - "8000:8000"
+    environment:
+      AI_CUSTOMER_SUPPORT_AGENT_HOST: "0.0.0.0"
+      AI_CUSTOMER_SUPPORT_AGENT_PORT: "8000"
+      AI_CUSTOMER_SUPPORT_AGENT_LOG_LEVEL: "INFO"
+    restart: unless-stopped
